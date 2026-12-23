@@ -5,7 +5,7 @@ ARG ALPINE_VERSION=3.24.4
 FROM caddy:${CADDY_VERSION}-builder AS builder
 
 RUN xcaddy build \
-    --with github.com/lucaslorentz/caddy-docker-proxy/v2@main \
+    --with github.com/lucaslorentz/caddy-docker-proxy/v2@master \
     --with github.com/mholt/caddy-dynamicdns \
     --with github.com/sablierapp/sablier/plugins/caddy \
     --with github.com/hslatman/caddy-crowdsec-bouncer/http \
